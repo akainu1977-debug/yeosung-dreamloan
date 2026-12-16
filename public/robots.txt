@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 Disallow: /admin
 
-Sitemap: https://loandream.co.kr/sitemap.xml
+Sitemap: https://womanloan.kr/sitemap.xml
