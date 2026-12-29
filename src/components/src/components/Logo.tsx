@@ -16,7 +16,7 @@ export function Logo({ tone = 'dark' }: { tone?: 'dark' | 'light' }) {
       </svg>
       <span className="flex flex-col leading-none">
         <span className={`text-lg font-bold tracking-tight ${light ? 'text-white' : 'text-navy-900'}`}>
-          여성드림론
+          우먼론
         </span>
         <span
           className={`mt-1 text-[10px] font-medium tracking-[0.2em] ${light ? 'text-navy-200' : 'text-muted'}`}
