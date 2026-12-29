@@ -41,7 +41,7 @@ export interface CompanyInfo {
 }
 
 export const company: CompanyInfo = {
-  name: '여성드림론',
+  name: '우먼론',
   ceo: '조세리',
   businessRegistrationNumber: '719-25-02575',
   lendingRegistrationNumber: null,
