@@ -71,7 +71,7 @@ export const warningNotices: { id: string; text: string; enabled: boolean }[] = 
 
 /** 회사 성격 고지 — 은행과의 구분 */
 export const generalDisclaimers: string[] = [
-  '여성드림론은 은행이 아닙니다. 대출 상품은 각 금융기관이 직접 제공합니다.',
+  '우먼론은 은행이 아닙니다. 대출 상품은 각 금융기관이 직접 제공합니다.',
   '대출 승인과 금리·한도는 금융기관 심사로 정해지며, 여성드림론이 보장하지 않습니다.',
   '자세한 상품 조건은 각 금융기관에서 다시 확인해 주세요.',
 ];
