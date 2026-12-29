@@ -52,7 +52,7 @@ export function Faq() {
           id="faq-title"
           eyebrow="FAQ"
           title="자주 묻는 질문"
-          intro="여성드림론의 서비스와 대출을 알아볼 때 많이 궁금해하시는 내용을 정리했습니다."
+          intro="우먼론의 서비스와 대출을 알아볼 때 많이 궁금해하시는 내용을 정리했습니다."
         />
         <ul className="border-t-2 border-navy-900">
           {faqs.map((f, i) => (
