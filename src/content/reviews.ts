@@ -49,7 +49,7 @@ export const reviews: Review[] = [
 export const reviewsSection = {
   eyebrow: 'Reviews',
   title: '고객 후기',
-  intro: '여성드림론의 컨설팅을 이용하신 고객께서 직접 남겨주신 이야기입니다.',
+  intro: '우먼론의 컨설팅을 이용하신 고객께서 직접 남겨주신 이야기입니다.',
   notice:
     '게시된 후기는 실제 이용 고객이 작성하고 게시에 동의한 내용입니다. 개인의 경험이며, 대출 승인 여부와 금리·한도는 각 금융기관의 심사에 따라 사람마다 다릅니다.',
 };
