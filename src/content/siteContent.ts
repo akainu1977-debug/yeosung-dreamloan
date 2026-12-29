@@ -18,7 +18,7 @@ export const navItems: { id: string; label: string }[] = [
 ];
 
 export const hero = {
-  eyebrow: '여성드림론 대출 컨설팅',
+  eyebrow: '우먼론 대출 컨설팅',
   title: ['대출이 부결되셨나요?', '저희는 모든 1금융에서 최대 1억, 금리 3%대로 100% 승인됩니다.'],
   lead: '저신용자, 무직자, 개인회생·파산면책 중이신 분도 가능합니다.',
   sub: '',
@@ -27,9 +27,9 @@ export const hero = {
 
 export const about = {
   eyebrow: 'About',
-  title: '여성드림론을 소개합니다.',
+  title: '우먼론을 소개합니다.',
   paragraphs: [
-    '여성드림론은 대출이 막막한 분들을 위한 대출 컨설팅 회사입니다.',
+    '우먼론은 대출이 막막한 분들을 위한 대출 컨설팅 회사입니다.',
     '어려운 금융 용어 대신 쉬운 말로, 내 상황에서 할 수 있는 방법을 알려드립니다.',
   ],
   values: [
@@ -115,7 +115,7 @@ export const process = {
 
 export const principles = {
   eyebrow: 'Principles',
-  title: '여성드림론의 약속',
+  title: '우먼론의 약속',
   intro: '어려운 상황일수록 정직하게 안내합니다.',
   items: [
     {
@@ -134,5 +134,5 @@ export const principles = {
       body: '확실하지 않은 것을 약속하지 않습니다.',
     },
   ],
-  commitment: '대출 승인과 금리·한도는 금융기관이 정합니다. 여성드림론은 이를 보장한다고 말하지 않습니다.',
+  commitment: '대출 승인과 금리·한도는 금융기관이 정합니다. 우먼론은 이를 보장한다고 말하지 않습니다.',
 } as const;
