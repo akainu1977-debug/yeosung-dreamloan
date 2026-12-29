@@ -3,7 +3,7 @@
   "private": true,
   "version": "1.0.0",
   "type": "module",
-  "description": "여성드림론 공식 기업 홈페이지 (원페이지)",
+  "description": "우먼론 공식 기업 홈페이지 (원페이지)",
   "scripts": {
     "dev": "vite",
     "build": "tsc -b && vite build",
